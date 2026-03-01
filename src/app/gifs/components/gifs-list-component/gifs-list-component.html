@@ -1,0 +1,15 @@
+<!-- <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+  @for (gif of gifs(); track $index) {
+    <gifs-list-item-component [imgUrl]="gif.url"></gifs-list-item-component>
+  }
+</div> -->
+
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+  @if (gifs().length > 0) {
+    @for (gif of gifs(); track $index) {
+      <gifs-list-item-component [imgUrl]="gif.url"></gifs-list-item-component>
+    }
+  } @else {
+    <p class="text-center text-gray-500">No hay resultados</p>
+  }
+</div>
